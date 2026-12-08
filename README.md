@@ -83,7 +83,7 @@ Built with **AI-assisted development** in Google Antigravity, guided by a writte
 ## Limitations
 
 - The citation check confirms that a cited paper was **retrieved**, not that it **supports** the specific claim.
-- Retrieval may favour recent papers over landmark trials. Sorting by relevance and prioritising RCTs and meta-analyses is planned.
+- Retrieval can return subgroup studies instead of landmark trials: the query matches any paper containing all its terms, and only the top 5 results (sorted by relevance) are used. Prioritising RCTs and meta-analyses is planned.
 - The synthesis can leave out retrieved evidence that contradicts its conclusion.
 - An over-narrow generated query can produce a false "no evidence" result, so a refusal does not always mean no evidence exists.
 - Only titles and abstracts are analysed, not full texts.
